@@ -1,0 +1,4 @@
+group,n,median_os_months,ci_low,ci_high,p,p_test,source
+GBM alone,9880,11.1,10,12.3,NA,NA,TriNetX Global Collaborative Network analysis (MS diagnosed >=1 day before GBM; GBM histology codes); values as reported in the original submitted Figure 6
+MS + GBM,33,9,6.8,11.2,NA,NA,TriNetX Global Collaborative Network analysis (MS diagnosed >=1 day before GBM; GBM histology codes); values as reported in the original submitted Figure 6
+hazard_ratio,NA,1.44,1,2.05,0.047,as reported in original submitted Figure 6,"Cox proportional hazards (MS + GBM vs GBM alone), p=0.047; as reported in the original submitted Figure 6"
