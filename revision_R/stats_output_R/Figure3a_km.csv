@@ -1,0 +1,3 @@
+group,n,deaths,median,flat_to,lo_txt,hi_txt,logrank_chisq,logrank_df,logrank_p
+lesion,7,6,2,NA,0.0,NE,6.838937251938221,1,0.008919188566445767
+none,14,12,7,NA,1.5,11.0,6.838937251938221,1,0.008919188566445767

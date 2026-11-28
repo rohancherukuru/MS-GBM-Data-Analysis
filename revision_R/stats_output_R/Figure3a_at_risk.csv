@@ -1,0 +1,13 @@
+group,time,n_at_risk
+lesion,0,7
+lesion,3,2
+lesion,6,0
+lesion,9,0
+lesion,12,0
+lesion,15,0
+none,0,14
+none,3,9
+none,6,7
+none,9,5
+none,12,3
+none,15,1

@@ -1,0 +1,4 @@
+group,n,deaths,median,lo,hi,flat_to,lo_txt,hi_txt,logrank_chisq,logrank_df,logrank_p
+High-efficacy,8,6,8,3,11,NA,3.0,11.0,10.553063931078151,2,0.005110122177612841
+Platform,5,4,1,0.5,NA,12,0.5,NE,10.553063931078151,2,0.005110122177612841
+None/unknown,8,8,1.5,0,3,2,0.0,3.0,10.553063931078151,2,0.005110122177612841

@@ -1,0 +1,4 @@
+group,n,year_min,year_max,year_median,rt_tmz_yes,rt_tmz_no,rt_tmz_unknown,published_before_tmz
+High-efficacy,8,2007,2022,2020,4,2,2,0
+Platform,5,2003,2022,2008,3,2,0,1
+None/unknown,8,1974,2015,1984.5,0,6,2,7

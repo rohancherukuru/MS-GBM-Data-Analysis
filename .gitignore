@@ -1,0 +1,5 @@
+revision_R/data/
+Rplots.pdf
+revision_R/figures_R/*.png
+revision_R/figures_R/*.tiff
+revision_R/stats_output_R/Figure2b_publication_year.csv

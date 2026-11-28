@@ -1,0 +1,9 @@
+var,label,group,n,pct,modelled
+Periventricular,Periventricular,Supratentorial,14,66.66666666666667,TRUE
+Juxtacortical,Juxtacortical,Supratentorial,4,19.047619047619047,TRUE
+DeepWhiteMatter,Deep white matter,Supratentorial,6,28.571428571428573,TRUE
+CorpusCallosum,Corpus callosum,Supratentorial,5,23.80952380952381,TRUE
+Brainstem,Brainstem/pons,Infratentorial,7,33.333333333333336,TRUE
+Cerebellum,Cerebellum,Infratentorial,7,33.333333333333336,TRUE
+SpinalCord,Spinal cord,Other,6,28.571428571428573,TRUE
+OpticPathway,Optic pathway,Other,2,9.523809523809524,TRUE
